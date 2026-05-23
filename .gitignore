@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local runtime state
+.env
+.nacos/
+
+# Skills are downloaded from Nacos at runtime.
+skills/*
+!skills/.gitkeep

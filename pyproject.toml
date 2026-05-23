@@ -1,0 +1,23 @@
+[project]
+name = "deepagents-nacos-poc"
+version = "0.1.0"
+description = "FastAPI POC for loading DeepAgents skills from Nacos Skill Registry through a Config Watcher manifest."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents==0.6.3",
+    "fastapi>=0.115.0",
+    "langchain-deepseek>=1.0.1",
+    "langchain-openai>=1.0.0,<2.0.0",
+    "langgraph>=1.0.0,<2.0.0",
+    "nacos-sdk-python==3.2.0",
+    "python-dotenv>=1.0.1",
+    "uvicorn[standard]>=0.34.0",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["app", "main", "nacos_skill_loader", "settings"]
